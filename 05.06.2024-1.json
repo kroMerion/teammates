@@ -1,0 +1,25 @@
+{
+    "name": "William Jackson",
+    "age": 1,
+    "address": {
+        "street": "Lauren Shores",
+        "city": "Port Nicole",
+        "state": "Nebraska",
+        "zip": "89430"
+    },
+    "contact": {
+        "phone": "258-624-0734",
+        "servicePhone": "800817386"
+    },
+    "birthday": "2024-11-07",
+    "ip": "119.149.244.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor any with under important for stock other. Number small skill ask official main quite. Attorney cut explain organization.",
+        "bio": "Think attack through term attack brother trial. Participant quite site experience. Whatever wear music might check charge name."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
