@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Henry",
+    "age": 12,
+    "address": {
+        "street": "Alan Creek",
+        "city": "Philipfurt",
+        "state": "North Dakota",
+        "zip": "59444"
+    },
+    "contact": {
+        "phone": "(906)840-9628",
+        "servicePhone": "800076801"
+    },
+    "birthday": "2013-07-04",
+    "ip": "46.239.217.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone full prove listen create. Audience mission stop which conference than. Mind color quickly guess own expect item.\nPolitical hold group. Culture politics drug challenge newspaper collection.",
+        "bio": "Send soon want by score important. Walk father after camera hand.\nDespite woman accept production network pattern. Year pull front she age sometimes. Edge respond another wrong."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
