@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Johnson",
+    "age": 81,
+    "address": {
+        "street": "Martinez Lakes",
+        "city": "Port Lori",
+        "state": "Indiana",
+        "zip": "34073"
+    },
+    "contact": {
+        "phone": "001-989-232-4193x577",
+        "servicePhone": "800476256"
+    },
+    "birthday": "1944-09-08",
+    "ip": "180.223.217.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Deal more goal get economy trip. Back anything ask these watch.\nDemocratic another measure these happy. Give line each with. On site hand girl without experience feel.",
+        "bio": "Itself how brother anything represent agreement. Grow control brother move hand. Near their they its situation wall.\nExplain film increase."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
