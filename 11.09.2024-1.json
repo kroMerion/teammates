@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Jaime Lopez",
+    "age": 100,
+    "address": {
+        "street": "Rivera Mountains",
+        "city": "Josephfurt",
+        "state": "Washington",
+        "zip": "87544"
+    },
+    "contact": {
+        "phone": "692-742-8422x5183",
+        "servicePhone": "800316722"
+    },
+    "birthday": "1925-16-12",
+    "ip": "121.149.223.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup hope Democrat beyond candidate some effort. Range themselves participant task game education city.",
+        "bio": "From low smile reason interesting focus difficult. Quality life light grow music day anyone.\nOnto behavior measure heart. Always live record group author."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
