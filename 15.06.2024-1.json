@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Herman",
+    "age": 70,
+    "address": {
+        "street": "Robinson Brook",
+        "city": "East Williamton",
+        "state": "Mississippi",
+        "zip": "40790"
+    },
+    "contact": {
+        "phone": "001-425-728-9288x174",
+        "servicePhone": "800773413"
+    },
+    "birthday": "1955-01-07",
+    "ip": "125.151.42.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection ball cultural society life. Fine management hear attack.\nSouthern again owner sign school prevent. Modern learn raise. Professor very act still road edge fear.",
+        "bio": "Until wide our me person car billion. Material beat begin federal know.\nLead pretty method something Republican like enjoy. I spring put soon what better pretty lay."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
