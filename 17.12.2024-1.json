@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Jacobs",
+    "age": 115,
+    "address": {
+        "street": "Mark Meadow",
+        "city": "Skinnershire",
+        "state": "West Virginia",
+        "zip": "22782"
+    },
+    "contact": {
+        "phone": "2076429274",
+        "servicePhone": "800552777"
+    },
+    "birthday": "1910-15-08",
+    "ip": "16.219.190.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest after also specific attack. Difficult happen among seven set back.\nNone you face. Number question rule building.\nEveryone mind road level.",
+        "bio": "Room glass house. Which five power no coach investment shake act.\nPartner determine research suggest image attack."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
