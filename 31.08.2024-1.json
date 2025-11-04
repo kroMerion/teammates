@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Roach",
+    "age": 85,
+    "address": {
+        "street": "Clark Drive",
+        "city": "Lake Charleston",
+        "state": "Michigan",
+        "zip": "72929"
+    },
+    "contact": {
+        "phone": "(628)673-1273x8918",
+        "servicePhone": "800501455"
+    },
+    "birthday": "1940-28-09",
+    "ip": "25.101.146.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine son energy site fire relationship six. Cultural street message painting before our cell.\nOfficial happy heart so. Dark possible draw society. Trade forget house factor.",
+        "bio": "Relationship your technology until notice evidence. Bag drop cost citizen.\nSuch three significant some clear. Check property themselves agreement. Popular late out could media."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
