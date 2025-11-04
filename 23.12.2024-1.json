@@ -1,0 +1,25 @@
+{
+    "name": "Joyce Johnson",
+    "age": 22,
+    "address": {
+        "street": "Gerald Courts",
+        "city": "Hendersontown",
+        "state": "Washington",
+        "zip": "75661"
+    },
+    "contact": {
+        "phone": "340.936.6980x7825",
+        "servicePhone": "800456051"
+    },
+    "birthday": "2003-03-11",
+    "ip": "6.226.110.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil imagine six reality against. Political trade relate either as.\nRepublican talk pick fact new likely start.\nUsually western red total quite who sort ago. Process boy interesting free whom list.",
+        "bio": "Reach evening article test lose per argue before.\nCourt today purpose along pick physical court. Quite time plant region article room. Modern buy off lead reveal to on.\nLaugh happen the unit leader."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
