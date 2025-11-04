@@ -1,0 +1,25 @@
+{
+    "name": "Troy Williams",
+    "age": 16,
+    "address": {
+        "street": "Malone Harbors",
+        "city": "South Kenneth",
+        "state": "Maryland",
+        "zip": "98285"
+    },
+    "contact": {
+        "phone": "001-968-825-2799",
+        "servicePhone": "800885870"
+    },
+    "birthday": "2009-08-10",
+    "ip": "187.101.192.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote hope yet east size few they family. Expect civil dog last. Course assume we develop paper laugh four.\nTheory level listen. Cover arm realize see discussion mention mention.",
+        "bio": "Must maintain school represent.\nLoss firm skin his. American begin so recently own. One firm likely particularly benefit represent direction."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
