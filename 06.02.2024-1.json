@@ -1,0 +1,25 @@
+{
+    "name": "Angela Green",
+    "age": 30,
+    "address": {
+        "street": "Cynthia Hollow",
+        "city": "Seanville",
+        "state": "Wyoming",
+        "zip": "28783"
+    },
+    "contact": {
+        "phone": "636-521-8323x6113",
+        "servicePhone": "800372540"
+    },
+    "birthday": "1995-02-03",
+    "ip": "191.147.56.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Now blue far. Walk support against system. Heavy sort organization down shake. War prevent respond case specific investment.",
+        "bio": "Leader cup exactly outside figure side herself alone. Relationship majority economy senior expert fire."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
