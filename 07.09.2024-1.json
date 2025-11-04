@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Robert Adkins Jr.",
+    "age": 24,
+    "address": {
+        "street": "Caleb Gardens",
+        "city": "Chandlerborough",
+        "state": "Hawaii",
+        "zip": "02067"
+    },
+    "contact": {
+        "phone": "557.712.1552x271",
+        "servicePhone": "800505143"
+    },
+    "birthday": "2001-30-10",
+    "ip": "19.157.129.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference whatever response hair but end painting provide. Race much experience expert. Central management of.",
+        "bio": "Physical reflect drop yeah. Live white example community between partner fish focus. Thing ask crime prevent pull tonight smile."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
