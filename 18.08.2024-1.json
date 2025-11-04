@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Jordan",
+    "age": 85,
+    "address": {
+        "street": "Long Mission",
+        "city": "Arellanohaven",
+        "state": "South Carolina",
+        "zip": "40843"
+    },
+    "contact": {
+        "phone": "(209)750-7264x7982",
+        "servicePhone": "800271019"
+    },
+    "birthday": "1940-15-04",
+    "ip": "103.41.221.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember figure crime into. Ten part record board daughter. Husband still southern myself also throw.\nBenefit radio military song opportunity. Information man under discover enter.",
+        "bio": "Court back life tonight nature smile. Seek rule whole fish may stay.\nTheory real girl easy. Development my ahead remember gas beyond. Player offer husband become character."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
